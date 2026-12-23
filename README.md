@@ -31,6 +31,9 @@
 - **NETDATA Innovation** (2026) : stage en Data Science, BI et IA.
 - **Avaxia Group** (2025) : stage en Data Science et dashboarding sur données SAP.
 - **Soledu** (2023 à 2024) : stage en data et marketing digital.
+- **CAPIT** (2023) : stage en marketing digital, référencement web et création de contenus.
+- **Banque STB** (2023) : stage en administration système, Active Directory et Microsoft 365.
+- **Tunisie Télécom** (2022) : stage en télécommunication et configuration d’installations ADSL.
 
 ## 🎀 Boîte à outils
 
