@@ -1,11 +1,18 @@
-<p align="center"><img src="banner-v2.svg" alt="Farah Ghazouani, Data Science, IA et développement logiciel" width="100%"></p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/farah-ghazouani/"><img src="https://img.shields.io/badge/LinkedIn-8E2F63?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:farah.ghazouani@etudiant-isi.utm.tn"><img src="https://img.shields.io/badge/M%E2%80%99%C3%A9crire-D6457F?style=for-the-badge" alt="M’écrire"></a>
-  <img src="https://img.shields.io/badge/Recherche-PFE%202027-4A1538?style=for-the-badge" alt="Recherche un PFE 2027">
+  <img src="banner-v2.svg" alt="Farah Ghazouani, Data Science, IA et développement logiciel" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/farah-ghazouani/">
+    <img src="https://img.shields.io/badge/LinkedIn-8E2F63?style=for-the-badge" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="mailto:farah.ghazouani@etudiant-isi.utm.tn">
+    <img src="https://img.shields.io/badge/M%E2%80%99%C3%A9crire-D6457F?style=for-the-badge" alt="M’écrire">
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Recherche-PFE%202027-4A1538?style=for-the-badge" alt="Recherche un PFE 2027">
+</p>
 ## 🌸 À propos
 
 Élève ingénieure en génie logiciel (3ème année) à l’ISI Tunis, avec un parcours en Data Science for Business (M1, ISG Tunis) et en technologies de l’information (licence, ISET’COM). J’aime transformer des données en produits utiles : modèles de machine learning, tableaux de bord et applications web.
